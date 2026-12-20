@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+*.xcodeproj
+.DS_Store
+*.safetensors
+*.gguf
+models/
+.tmp_py/
+.tmp_*
+.wrangler/
+HUGGINGFACE_POST.md
